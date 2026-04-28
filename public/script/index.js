@@ -3,7 +3,7 @@ document.addEventListener("DOMContentLoaded", async function() {
 
 	const osc = ctx.createOscillator();
 
-	osc.type = "sine";
+	osc.type = "square";
 	osc.frequency.setValueAtTime(440., ctx.currentTime);
 
 	osc.connect(ctx.destination);
